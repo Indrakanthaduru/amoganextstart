@@ -38,4 +38,10 @@ yarn-error.log*
 .vscode
 
 # swc
-.swc
+.swc/junit.xml
+/e2e-junit.xml
+.vitest
+/e2e/test-results
+/e2e/.cache
+/playwright-report
+blob-report/
