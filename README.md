@@ -19,15 +19,15 @@
   <sub>Created by <a href="https://twitter.com/michaeltroya_">Michael Troya</a>
 </div>
 
-<br/>
+  <br/>
 
-<p align="center">
-  <a href="#features"><strong>Features</strong></a> ·
-  <a href="#clone-and-run-locally"><strong>Clone and run locally</strong></a> ·
-  <a href="#documentation"><strong>Documentation</strong></a> ·
-  <a href="#feedback-and-issues"><strong>Feedback and issues</strong></a>
-</p>
-<br/>
+  <p align="center">
+    <a href="#features"><strong>Features</strong></a> ·
+    <a href="#clone-and-run-locally"><strong>Clone and run locally</strong></a> ·
+    <a href="#documentation"><strong>Documentation</strong></a> ·
+    <a href="#feedback-and-issues"><strong>Feedback and issues</strong></a>
+  </p>
+  <br/>
 
 ## Features
 
@@ -47,7 +47,7 @@
 - 🚫 lint-staged — Run ESLint and Prettier against staged Git files
 - 👷 Github Actions — Run Type Checks, Tests, and Linters on Pull Requests
 - 🗂 Path Mapping — Import components or images using the `@` prefix
-- ⚪⚫ Dark mode - Toggle theme modes with [next-themes](https://github.com/pacocoursey/next-themes)
+- ⪪⪫ Dark mode - Toggle theme modes with [next-themes](https://github.com/pacocoursey/next-themes)
 - ✨ Next Top Loader - Render a pleasent top loader on navigation with [nextjs-toploader](https://github.com/TheSGJ/nextjs-toploader)
 - 🔋 Lots Extras - Next Bundle Analyzer, Vercel Analytics, Vercel Geist Font
 
@@ -73,7 +73,7 @@
 
    ```
    NEXT_PUBLIC_SUPABASE_URL=[INSERT SUPABASE PROJECT URL]
-   NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=[INSERT SUPABASE PROJECT API ANON KEY]
+   NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=[INSERT SUPABASE PROJECT API ALON KEY]
    ```
 
    Both `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` can be found in [your Supabase project's API settings](https://app.supabase.com/project/_/settings/api)
@@ -137,3 +137,6 @@ This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md
 ## Feedback and issues
 
 Please file feedback and issues [here](https://github.com/michaeltroya/supa-next-starter/issues).
+
+
+<!-- Last updated by Indrakanthaduru -->
